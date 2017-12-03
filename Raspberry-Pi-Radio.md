@@ -40,3 +40,14 @@ $ pavucontrol
   * Devices > PulseAudio
 
 ### WebSDR
+* Go to http://www.websdr.org/
+* Choose a station
+* Set up audio stuff
+```
+$ sudo apt-get install pavucontrol
+$ pavucontrol
+```
+* Playback > Show: `All Streams`
+* Start Fldigi
+* Configure > [Sound Card](http://www.w1hkj.com/FldigiHelp-3.21/html/sound_card_configuration_page.html) 
+  * Devices > PulseAudio
