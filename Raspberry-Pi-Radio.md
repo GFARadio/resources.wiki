@@ -19,5 +19,24 @@ $ sudo apt–get dist-upgrade
 ### Radio Transceiver
 * Start Fldigi
 * Configure > [Rig Control](http://www.w1hkj.com/FldigiHelp-3.21/html/rig_control_page.html)
-* Configure > [Sound Card](http://www.w1hkj.com/FldigiHelp-3.21/html/sound_card_configuration_page.html) > Devices 
- * Devices > PulseAudio
+* Configure > [Sound Card](http://www.w1hkj.com/FldigiHelp-3.21/html/sound_card_configuration_page.html) 
+  * Devices > PulseAudio
+
+### SDR
+* Install radio stuff.
+```
+$ sudo apt-get install gnuradio
+$ sudo apt-get install rtl-sdr gr-osmosdr
+$ sudo apt-get install gqrx-sdr
+$ sudo apt-get install pavucontrol
+```
+* Configure audio routing.
+```
+$ pavucontrol
+```
+* Playback > Show: `All Streams`
+* Start Fldigi
+* Configure > [Sound Card](http://www.w1hkj.com/FldigiHelp-3.21/html/sound_card_configuration_page.html) 
+  * Devices > PulseAudio
+
+### WebSDR
