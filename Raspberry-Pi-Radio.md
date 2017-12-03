@@ -38,6 +38,7 @@ $ pavucontrol
 * Start Fldigi
 * Configure > [Sound Card](http://www.w1hkj.com/FldigiHelp-3.21/html/sound_card_configuration_page.html) 
   * Devices > PulseAudio
+* [More Info](http://www.hamradioandvision.com/websdr-digital-modes/)
 
 ### WebSDR
 * Go to http://www.websdr.org/
