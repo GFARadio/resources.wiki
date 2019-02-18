@@ -1,0 +1,1 @@
+![](https://github.com/GFARadio/resources/raw/master/relay.png)
