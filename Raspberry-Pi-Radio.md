@@ -52,3 +52,6 @@ $ pavucontrol
 * Start Fldigi
 * Configure > [Sound Card](http://www.w1hkj.com/FldigiHelp-3.21/html/sound_card_configuration_page.html) 
   * Devices > PulseAudio
+
+## Mac
+Install all of the above on a Mac: http://aaronscher.com/wireless_com_SDR/MacOSX_install_gnu_radio.html
